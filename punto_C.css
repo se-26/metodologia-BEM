@@ -1,0 +1,41 @@
+/* Bloque principal: closet */
+.closet {
+    border: 3px solid #df009c;
+    background-color: rgb(236, 138, 199);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.closet__title {
+    text-align: center;
+    color: #040205;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Sección de zapatos */
+.closet__shoes {
+    margin-top: 15px;
+    background-color: rgb(244, 247, 93);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #fff01a;
+}
+
+.closet__section-title {
+    color: #000000;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Elementos: items de zapatos */
+.closet__shoes-item {
+    color: rgb(34, 52, 211);
+    font-weight: bold;
+    text-decoration: underline;
+    padding: 8px;
+    margin: 5px 0;
+    background-color: #88bee2;
+    border-radius: 4px;
+}

@@ -1,0 +1,105 @@
+/* Contenedor general */
+.house {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.house__title {
+    text-align: center;
+    font-size: 32px;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+/* BLOQUE: Kitchen (Cocina) */
+.kitchen {
+    background-color: rgb(243, 134, 194);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 2px solid #db00a4;
+}
+
+.kitchen__title {
+    color: #bd0394;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.kitchen__item {
+    padding: 10px;
+    margin: 8px 0;
+    background-color: #fff;
+    border-left: 4px solid #f312a8;
+    font-weight: 500;
+}
+
+/* Modificador: item nuevo */
+.kitchen__item--new {
+    color: rgb(194, 41, 135);
+    font-weight: bold;
+    background-color: #f1b1d1;
+}
+
+/* BLOQUE: Bedroom (Habitación) */
+.bedroom {
+    background-color: rgb(252, 233, 60);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 2px solid #b19f03;
+}
+
+.bedroom__title {
+    color: #a7a400;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.bedroom__item {
+    padding: 10px;
+    margin: 8px 0;
+    background-color: #ffffff;
+    border-left: 4px solid #d8d52b;
+    font-weight: 500;
+}
+
+/* Modificador: item grande */
+.bedroom__item--big {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(160, 170, 16);
+    background-color: #fdfb78f8;
+    padding: 15px;
+}
+
+/* BLOQUE: Livingroom (Sala) */
+.livingroom {
+    background-color: rgb(177, 224, 240);
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #1471af;
+}
+
+.livingroom__title {
+    color: #0064a7;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.livingroom__item {
+    padding: 10px;
+    margin: 8px 0;
+    background-color: #fff;
+    border-left: 4px solid #1d95e6;
+    font-weight: 500;
+}
+
+/* Modificador: item nuevo */
+.livingroom__item--new {
+    color: rgb(22, 116, 224);
+    font-weight: bold;
+    background-color: #b3e5ee;
+}
